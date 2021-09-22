@@ -1,1 +1,1 @@
-Welcome to the onset-noclip wiki!
+# [Client functions](https://github.com/vugi99/onset-vnpcs/wiki/Client-functions)
